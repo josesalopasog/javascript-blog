@@ -1,6 +1,6 @@
 
 
-const A02_Javascript_Basics = () => {
+const A02_Javascript_DataTypes = () => {
     return (
         <article className="article">
             <h2>2. Data Types and Syntax</h2>
@@ -40,4 +40,4 @@ const A02_Javascript_Basics = () => {
     );
 };
 
-export default A02_Javascript_Basics;
+export default A02_Javascript_DataTypes;
