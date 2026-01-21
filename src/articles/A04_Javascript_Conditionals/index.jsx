@@ -22,7 +22,7 @@ const A04_Javascript_Conditionals = () => {
             </p>
             <pre>
                 {`if (condition) {      
-    // code to be executed if condition is true
+    // code to be executed if conditon is true
 } else {        
     // code to be executed if condition is false
 }`}
