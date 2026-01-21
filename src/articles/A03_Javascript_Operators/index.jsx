@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A03_Javascript_Operators = () => {
     return (
         <article className="article">
-            <h2>3. Operators</h2>
+            <h2><GradientText>3. Operators</GradientText></h2>
             <p>
                 JavaScript provides a variety of operators to perform operations on variables and values. These operators can be categorized into several types:
             </p>

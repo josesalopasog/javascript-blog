@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A04_Javascript_Conditionals = () => {
     return (
         <article className="article">
-            <h2>4. Conditionals</h2>
+            <h2><GradientText>4. Conditionals</GradientText></h2>
             <p>
                 Conditionals in JavaScript are used to perform different actions based on different conditions. The primary conditional statements in JavaScript include:
             </p>

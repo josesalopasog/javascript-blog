@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A02_Javascript_DataTypes = () => {
     return (
         <article className="article">
-            <h2>2. Data Types and Syntax</h2>
+            <h2><GradientText>2. Data Types and Syntax</GradientText></h2>
             <p>
                 JavaScript has several built-in data types that can be categorized into primitive and non-primitive types. Understanding these data types is essential for effective programming in JavaScript.
             </p>

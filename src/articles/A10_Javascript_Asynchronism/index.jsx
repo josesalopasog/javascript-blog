@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A10_Javascript_Asynchronism = () => {
     return (
         <article className="article">
-            <h2>10. JavaScript Asynchronism</h2>
+            <h2><GradientText>10. JavaScript Asynchronism</GradientText></h2>
             <p>
                 Asynchronous programming in JavaScript allows you to perform tasks without blocking the main thread, enabling smoother user experiences. Common asynchronous patterns include callbacks, promises, and async/await.
             </p>

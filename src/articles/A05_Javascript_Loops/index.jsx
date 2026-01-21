@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A05_JavaScript_Loops = () => {
     return (
         <article className="article">
-            <h2>5. Loops</h2>
+            <h2><GradientText>5. Loops</GradientText></h2>
             <p>
                 Loops in JavaScript are used to execute a block of code multiple times as long as a specified condition is true. The primary loop statements in JavaScript include:
             </p>

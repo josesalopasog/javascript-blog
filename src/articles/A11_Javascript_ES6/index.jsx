@@ -1,8 +1,9 @@
+import GradientText from "../../components/GradientText";
 
 const A11_Javascript_ES6 = () => {
     return(
         <article className="article">
-            <h3>ES6 (ECMAScript 2015)</h3>
+            <h3><GradientText>ES6 (ECMAScript 2015)</GradientText></h3>
             <p>
                 ES6, also known as ECMAScript 2015, is a major update to JavaScript that introduced many new features and improvements to the language. Some of the key features of ES6 include:
             </p>

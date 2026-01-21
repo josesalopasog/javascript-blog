@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A06_Javascript_Functions = () => {
     return (
         <article className="article">
-            <h2>6. Functions and Scope</h2>
+            <h2><GradientText>6. Functions and Scope</GradientText></h2>
             <p>
                 Functions in JavaScript are reusable blocks of code that perform a specific task. They can take inputs, called parameters, and can return an output. Functions help in organizing code and promoting code reusability. There are several ways to define functions in JavaScript:
             </p>

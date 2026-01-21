@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A08_Javascript_Objects = () => {
     return (
         <article className="article">
-            <h2>8. Objects in JavaScript</h2>
+            <h2><GradientText>8. Objects in JavaScript</GradientText></h2>
             <p>
                 Objects in JavaScript are collections of key-value pairs that allow you to store and manage related data and functionality. They are a fundamental part of JavaScript and are used extensively in web development. Objects can represent real-world entities, configurations, or any structured data.
             </p>

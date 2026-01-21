@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A01_Javascript_Basics = () => {
     return (
         <article className="article">
-            <h2>1. JavaScript Basics</h2>
+            <h2><GradientText>1. JavaScript Basics</GradientText></h2>
             <p>
                 JavaScript is a high-level interpreted programming language that runs in the browser and allows web applications to be interactive, logic, and  have dynamic behavior. It is also one of the three core technologies of web development, alongside HTML and CSS.
             </p>

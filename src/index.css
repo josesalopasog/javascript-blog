@@ -125,12 +125,17 @@ h2 {
 }
 
 h3 {
+  @apply text-[#E100FF] dark:text-[#00E1FF];
   font-size: clamp(0.75rem, 1.5vw, 1rem);
   font-family: "CalSans";
   margin: 10px 0px;
 }
 
-main{
+strong{
+  @apply text-[#E100FF] dark:text-[#00E1FF];
+}
+
+main {
   display: flex;
   flex-direction: column;
   align-items: center;

@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A09_Javascript_DOM = () => {
     return (
         <article className="article">
-            <h2>9. JavaScript DOM Manipulation</h2>
+            <h2><GradientText>9. JavaScript DOM Manipulation</GradientText></h2>
             <p>
                 The Document Object Model (DOM) is a programming interface for web documents. It represents the page so that programs can change the document structure, style, and content. JavaScript can be used to manipulate the DOM to create dynamic web pages.
             </p>

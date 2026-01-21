@@ -1,9 +1,10 @@
+import GradientText from "../../components/GradientText";
 
 
 const A07_Javascript_Arrays = () => {
     return (
         <article className="article">
-            <h2>7. Arrays</h2>
+            <h2><GradientText>7. Arrays</GradientText></h2>
             <p> 
                 Arrays in JavaScript are used to store multiple values in a single variable. They are ordered collections of items, which can be of any data type, including numbers, strings, objects, and even other arrays. Arrays are dynamic in size, meaning they can grow and shrink as needed.
             </p>
