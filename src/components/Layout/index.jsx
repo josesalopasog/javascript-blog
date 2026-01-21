@@ -5,6 +5,7 @@ import A04_Javascript_Conditionals from "../../articles/A04_Javascript_Condition
 import A05_JavaScript_Loops from "../../articles/A05_Javascript_Loops";
 import A06_Javascript_Functions from "../../articles/A06_Javascript_Functions";
 import A07_Javascript_Arrays from "../../articles/A07_Javascript_Arrays";
+import A08_Javascript_Objects from "../../articles/A08_Javascript_Objects";
 import Header from "../Header"
 
 const Layout = () => {
@@ -19,6 +20,7 @@ const Layout = () => {
                 <A05_JavaScript_Loops />
                 <A06_Javascript_Functions />
                 <A07_Javascript_Arrays />
+                <A08_Javascript_Objects />
             </main>
         </>
     )

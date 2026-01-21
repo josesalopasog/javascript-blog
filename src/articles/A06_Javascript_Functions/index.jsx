@@ -73,7 +73,17 @@ function hoistedFunction() {
     console.log("This function is hoisted!");
 }`} 
             </pre>  
-                                            
+            <h3>Default Parameters:</h3>
+            <p>
+                Default parameters allow you to specify default values for function parameters. If no value is passed for a parameter, the default value will be used.
+            </p>
+            <pre>
+                {`function greet(name = "Guest") {
+    console.log("Hello, " + name);
+}
+greet(); // Output: Hello, Guest
+greet("John"); // Output: Hello, John`}
+            </pre>
 
         </article>
     )
