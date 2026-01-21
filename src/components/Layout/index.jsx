@@ -7,6 +7,7 @@ import A06_Javascript_Functions from "../../articles/A06_Javascript_Functions";
 import A07_Javascript_Arrays from "../../articles/A07_Javascript_Arrays";
 import A08_Javascript_Objects from "../../articles/A08_Javascript_Objects";
 import A09_Javascript_DOM from "../../articles/A09_Javascript_DOM";
+import A10_Javascript_Asynchronism from "../../articles/A10_Javascript_Asynchronism";
 import Header from "../Header"
 
 const Layout = () => {
@@ -23,6 +24,7 @@ const Layout = () => {
                 <A07_Javascript_Arrays />
                 <A08_Javascript_Objects />
                 <A09_Javascript_DOM />
+                <A10_Javascript_Asynchronism />
             </main>
         </>
     )
